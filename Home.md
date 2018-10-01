@@ -44,7 +44,7 @@ The Deaf.'s learning environment is by  visual channel (Oxford, 2012). Consequen
 
 # Web literacy for the Deaf Will:
 
-* Improve visibility for Deaf. Community,  researchers and developers by making a platform  that is easy to use and interact either for Deaf. usereveryone who wants to learn more about Deaf Culture and benefit from didactics. 
+* Improve visibility for Deaf. Community,  researchers and developers by making a platform  that is easy to use and interact either for Deaf. and everyone who wants to learn more about Deaf Culture and benefit from didactics. 
 
 *  We  will keep values of undestanding, sharing and promoting participation in  benefit of the Deaf Communities. 
 
