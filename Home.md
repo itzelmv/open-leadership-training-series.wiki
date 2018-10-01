@@ -3,7 +3,7 @@ Inspire future generations by providing the most exciting and diverse speakers f
 
 Welcome!
 First and foremost, Welcome! Willkommen! 🎊 Bienvenue! 🎈🎈🎈
- 🎉![We are all Community](https://youtu.be/mZbRdlRgHZ4) 
+ 🎉[Part of the work with the  mexican Deaf. ](https://youtu.be/mZbRdlRgHZ4)
 
 Thank you for visiting Web Literacy for the Deaf 
 
