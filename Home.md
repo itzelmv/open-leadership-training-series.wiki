@@ -75,6 +75,14 @@ We need expertise in fundraising, platform  development, user experience design 
 If you are interested to promote activities and attitudes so necessary for the Deaf. souch as:
  what does it mean to communicate empathically? Which are  the healthy limits in a relationship? How can I build an orchard in the garden or in the community to sell or eat its products? Does someone explain me what menopause means? How does the brain work? What does the synapse mean? Why is a person depressed? The content is creative information explained to the Deaf. If you're looking to learn to code, try out working collaboratively, be challenged and heart touched  by diference and get some experience in inclusion or translate you skills to the digital domain and to the searching for crowdfunding. In all cases we want you to join us!.
 
+We need: 
+* Hardware
+* Development
+* Design
+* Two video cameras or cell phones of good resolution.
+* Website for the  digital data platform
+* A Mexican Sign Language interpreter
+
 # Get involved
 
 You can contribute by supporting us to implement digital content for this platform designed  for a community or school where deaf student or users  can establish their business project and search for a bureau of companies that buy the products and services. A plataform where creative biology contents be developed.  As a platform that we will design, we commit ourselves to obtain the accreditation of socially responsible companies to the contributors. All this information and experiences will be uploaded to our digital platform.
