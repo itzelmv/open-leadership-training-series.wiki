@@ -3,8 +3,7 @@ Inspire future generations by providing the most exciting and diverse speakers f
 
 Welcome!
 First and foremost, Welcome! Willkommen! 🎊 Bienvenue! 🎈🎈🎈
- 🎉![We are all Community](https://www.bing.com/images/search?
-view=detailV2&ccid=tAFLomor&id=01ABC8CD8A9C2FA5A51999EE3E46E3BC7C7543A7&thid=OIP.tAFLomor7iU3U0KzQXvYQQHaC9&mediaurl=http%3a%2f%2fwww.cultura-sorda.org%2fwp-content%2fuploads%2f2015%2f04%2fL-S-M.jpg&exph=374&expw=936&q=lengua+de+se%c3%b1as+mexicana+imagen&simid=608038475453566540&selectedIndex=99&ajaxhist=0) 
+ 🎉![We are all Community](https://youtu.be/mZbRdlRgHZ4) 
 
 Thank you for visiting Web Literacy for the Deaf 
 
